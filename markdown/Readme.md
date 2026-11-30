@@ -71,6 +71,6 @@ for (i in 1..5){
 - [GitHub](https://github.com)
 
 ## Task List 
-- [  ] Item 1
-- [  ] Item 2
+- [ ] Item 1
+- [ ] Item 2
 - [X] Item 3
